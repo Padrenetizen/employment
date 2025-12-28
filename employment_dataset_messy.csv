@@ -1,0 +1,10 @@
+emp_id,first_name,last_name,gender,department,hire_date,salary,company_id,status
+101,John,Smith,M,Sales,2019/05/12,58000.0,1,Active
+102,maria,Jones,F,Finance,2021-03-18,62000.0,2,Active
+103,Kevin,Brown,M,logistics,2018-10-01,49000.0,3,Active
+104,Susan,Davis,F,HR,2020-06-25,51000.0,4,Resigned
+105,David,Wilson,Male,IT,11-Feb-2023,68000.0,1,Active
+106,Emma,Johnson,F,Healthcare,2022-07-15,,5,Active
+107,Mark,Lee,,Sales,2020-01-05,47000.0,7,active
+108,Anna,Scott,F,energy,2021-11-22,56000.0,6,Terminated
+108,Anna,Scott,F,energy,2021-11-22,56000.0,6,Terminated
